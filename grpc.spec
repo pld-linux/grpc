@@ -12,7 +12,7 @@ Summary:	RPC library and framework
 Summary(pl.UTF-8):	Biblioteka i szkielet RPC
 Name:		grpc
 Version:	1.81.1
-Release:	1
+Release:	2
 License:	Apache v2.0
 Group:		Libraries
 #Source0Download: https://github.com/grpc/grpc/releases
@@ -86,6 +86,7 @@ Requires:	openssl-devel
 Requires:	opentelemetry-cpp-devel >= 1.27
 %endif
 Requires:	re2-devel >= 20240702
+%{?with_systemd:Requires:	systemd-devel >= 1:233}
 Requires:	zlib-devel
 
 %description devel
